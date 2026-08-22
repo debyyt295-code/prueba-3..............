@@ -1,0 +1,331 @@
+* { 
+  margin: 0px; 
+  padding: 0px;
+}
+
+@font-face { 
+  font-family: 'Cinzel Decorative'; 
+  src: url('CinzelDecorative-Black.ttf') format('truetype'); 
+}
+
+@font-face { 
+  font-family: 'Cinzel Decorative2'; 
+  src: url('CinzelDecorative-Regular.ttf') format('truetype'); 
+}
+
+body {
+  background-image: url("Kiss You Love GIF.gif");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+#cabeceralogo { 
+  display: flex; 
+  justify-content: center; 
+  background-color: rgba(109, 186, 232, 0.70);
+  width: 96%; 
+  height: 150px; 
+  padding: 0% 2%;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  position: relative;
+  z-index: 1000;
+}
+
+#cabeceralogo > div { 
+  flex: 1; 
+  max-width: 960px; 
+  padding-top: 45px; 
+}
+
+#cabeceralogo h1 { 
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 42px;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+main { 
+  display: flex; 
+  justify-content: center; 
+  width: 96%; 
+  padding: 2%; 
+  background: transparent;
+}
+
+main > div { 
+  display: flex; 
+  flex: 1; 
+  max-width: 960px; 
+}
+
+#articulosprincipales {
+  flex: 1;
+  margin-right: 20px;
+  padding-top: 30px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  color: #000;
+}
+
+article { 
+  position: relative; 
+  padding: 0px 40px 20px 40px; 
+}
+
+article h1 { 
+  margin-bottom: 5px; 
+  font-family: 'Cinzel Decorative2';
+  font-size: 30px;
+  font-weight: sans-serif;
+}
+
+article p { 
+  font: 18px Georgia, sans-serif; 
+}
+
+figure { 
+  margin: 10px 0px; 
+}
+
+figure img { 
+  max-width: 98%; 
+  padding: 1%; 
+  border: 1px solid;
+}
+
+.articulo-libro {
+  margin-top: 25px;
+}
+
+.libro {
+  display: flex;
+  justify-content: center;
+  margin: 25px 0px 35px 0px;
+  perspective: 1200px;
+}
+
+.libro-contenedor {
+  position: relative;
+  width: 410px;
+  height: 590px;
+  transform-style: preserve-3d;
+}
+
+.libro-info {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 25px;
+  background-color: #A6DEFF;
+  border: 3px solid #2b7787;
+  border-radius: 6px;
+  box-shadow: inset 0px 0px 22px rgba(0, 0, 0, 0.18);
+  overflow: auto;
+}
+
+.libro-info h2 {
+  font-family: 'Cinzel Decorative2', Georgia, serif;
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.libro-info p {
+  font: 18px Georgia, serif;
+  line-height: 1.4;
+  color: #333333;
+}
+
+.libro-portada {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  padding: 0px;
+  border: 3px solid #2b7787;
+  border-radius: 6px;
+  object-fit: cover;
+  box-sizing: border-box;
+  transform-origin: left center;
+  transition: transform 1s ease, box-shadow 1s ease;
+  backface-visibility: hidden;
+  cursor: pointer;
+  box-shadow: 8px 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.libro-contenedor:hover .libro-portada,
+.libro-contenedor:focus .libro-portada,
+.libro-contenedor:active .libro-portada {
+  transform: rotateY(-145deg);
+  box-shadow: 20px 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 1120px) {
+  article h1 { 
+    margin-bottom: 0px; 
+  } 
+}
+
+
+@media (max-width: 720px) { 
+  main > div { 
+    display: block; 
+    width: 100%;
+  } 
+  #articulosprincipales { 
+    width: 75%; 
+    margin-right: 0px; 
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .libro-contenedor {
+    width: 500px;
+    height: 580px;
+  }
+
+  .libro-info h2 {
+    font-size: 22px;
+  }
+
+  .libro-info p {
+    font-size: 16px;
+  }
+}
+
+
+@media (max-width: 480px) { 
+  #cabeceralogo > div { 
+    text-align: center; 
+  }
+
+  #cabeceralogo h1 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  #articulosprincipales {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .libro {
+    width: 100%;
+    margin: 25px auto 35px auto;
+  }
+
+  .libro-contenedor {
+    width: 300px;
+    height: 400px;
+    margin: 0px auto;
+  }
+
+  .libro-info {
+    padding: 18px;
+  }
+
+  .libro-info h2 {
+    font-size: 20px;
+  }
+
+  .libro-info p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 180px) {
+  #cabeceralogo {
+    width: 100%;
+    height: 75px;
+    padding: 0px;
+  }
+
+  #cabeceralogo > div {
+    padding-top: 24px;
+  }
+
+  #cabeceralogo h1 {
+    font-size: 10px;
+  }
+
+  main {
+    width: 100%;
+    padding: 8px 0px;
+    box-sizing: border-box;
+  }
+
+  main > div {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #articulosprincipales {
+    width: 96%;
+    padding-top: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+
+  .libro {
+    margin: 14px auto 18px auto;
+    width: 100%;
+  }
+
+  .libro-contenedor {
+    width: 108px;
+    height: 150px;
+    margin: 0px auto;
+  }
+
+  .libro-info {
+    padding: 8px;
+  }
+
+  .libro-info h2 {
+    font-size: 12px;
+    line-height: 1.15;
+    margin-bottom: 6px;
+  }
+
+  .libro-info p {
+    font-size: 9px;
+    line-height: 1.2;
+  }
+
+  .libro-contenedor:hover .libro-portada,
+  .libro-contenedor:focus .libro-portada,
+  .libro-contenedor:active .libro-portada {
+    transform: rotateY(-95deg);
+    box-shadow: 6px 3px 10px rgba(0, 0, 0, 0.35);
+  }
+
+  @media (min-width: 481px) and (max-width: 800px) {
+
+  #articulosprincipales {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .libro {
+    width: 100%;
+    margin: 30px auto 40px auto;
+  }
+
+  .libro-contenedor {
+    width: 360px !important;
+    height: 520px !important;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
